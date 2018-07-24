@@ -10,9 +10,10 @@ Affects gameplay
 * Boss bar is not showing up.
 * Undyed shulker box is not remapped properly so cannot be used.
 * Purpur blocks/pillar/stairs map to incorrect blocks which prohibits their use.
-* Lightning
+* Light updates are not working properly. (This affects gameplay since it gets so dark its hard to see anything).
 * TNT minecarts cannot be ignited.
 * Hopper minecarts is not working; shown as normal minecart, but it cannot be used.
+* Sometimes the player gets stuck on stairs.
 
 Visual glitches
 ---
@@ -20,3 +21,8 @@ Visual glitches
 * Purpur slabs incorrectly maps to red sandstone slabs.
 * Primed TNT entity is missing.
 * No breaking effect when throwing eggs
+* Double chests are shown as two single chests
+* Falling blocks look wrong.
+* Squids are rotated 90 degrees.
+* Breaking block animation is missing for the player breaking the block.
+
