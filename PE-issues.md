@@ -3,11 +3,20 @@ Known issues in PSPE:
 Affects gameplay
 ---
 
-* Client connection freezes
-* Enhancement table not working
-* Minecarts disappear when clicked
+* Client connection freezes.
+* Minecarts disappear when clicked.
+* Enhancement table not working.
+* Pistons are not working.
+* Boss bar is not showing up.
+* Undyed shulker box is not remapped properly so cannot be used.
+* Purpur blocks/pillar/stairs map to incorrect blocks which prohibits their use.
+* Lightning
+* TNT minecarts cannot be ignited.
+* Hopper minecarts is not working; shown as normal minecart, but it cannot be used.
 
 Visual glitches
 ---
-
+* Dyed shulker boxes get wrong color.
+* Purpur slabs incorrectly maps to red sandstone slabs.
+* Primed TNT entity is missing.
 * No breaking effect when throwing eggs
