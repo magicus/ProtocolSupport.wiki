@@ -7,7 +7,7 @@ Affects gameplay
 * Minecarts disappear when clicked.
 * Enhancement table not working.
 * Pistons are not working.
-* Boss bar is not showing up.
+* Boss bar is not showing up. (PSPS)
 * Undyed shulker box is not remapped properly so cannot be used.
 * Purpur blocks/pillar/stairs map to incorrect blocks which prohibits their use.
 * Light updates are not working properly. (This affects gameplay since it gets so dark its hard to see anything).
