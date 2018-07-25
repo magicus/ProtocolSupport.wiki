@@ -3,7 +3,7 @@ Known issues in PSPE:
 Affects gameplay
 ---
 
-* Client connection freezes.
+* ~Client connection freezes.~ (Workaround exists)
 * Minecarts disappear when clicked.
 * Enhancement table not working.
 * Pistons are not working.
