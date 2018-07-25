@@ -17,6 +17,8 @@ Affects gameplay
 
 Visual glitches
 ---
+* Arrow flying animation seems to be delayed (?) and weird.
+* Throwing eggs and snowballs doesn't show the item being thrown until after a delay. (Same as above?)
 * Dyed shulker boxes get wrong color.
 * Purpur slabs incorrectly maps to red sandstone slabs.
 * Primed TNT entity is missing.
