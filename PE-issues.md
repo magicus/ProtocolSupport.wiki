@@ -27,4 +27,4 @@ Visual glitches
 * Falling blocks look wrong.
 * Squids are rotated 90 degrees.
 * Breaking block animation is missing for the player breaking the block.
-
+* Ender dragons are offset vertically, and 45* yaw
