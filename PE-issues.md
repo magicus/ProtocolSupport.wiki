@@ -13,7 +13,7 @@ Affects gameplay
 * Light updates are not working properly. (This affects gameplay since it gets so dark its hard to see anything).
 * TNT minecarts cannot be ignited.
 * Hopper minecarts is not working; shown as normal minecart, but it cannot be used.
-* Sometimes the player gets stuck on stairs.
+* ~~Sometimes the player gets stuck on stairs.~~
 
 Visual glitches
 ---
