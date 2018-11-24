@@ -29,7 +29,7 @@ Visual glitches
 * Breaking block animation is missing for the player breaking the block.
 * Ender dragons are offset vertically, and 45* yaw
 
-Missing/broken remaps
+Missing/broken remaps as tested on PE 1.7:
 * Block: "Pure" shulker box is remapped to Purple shulker box.
 * Item: "Pure" shulker box has probably bad item, keeps "disappearing".
 * Item: Concrete powder of a color gets remapped to white. Real concrete powder (as placed by PC player in chest) shows up as Structure Block.
