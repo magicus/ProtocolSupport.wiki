@@ -33,5 +33,5 @@ Missing/broken remaps
 * Block: "Pure" shulker box is remapped to Purple shulker box.
 * Item: "Pure" shulker box has probably bad item, keeps "disappearing".
 * Item: Concrete and concrete powder of color gets remapped to white.
-* Block: Not even white concrete powder can even be placed, so probably has incorrect mapping.
-
+* Block: No concrete powder can be placed, or shows up if placed by PC, so probably has incorrect mapping.
+* Block: No coral blocks shows up.
