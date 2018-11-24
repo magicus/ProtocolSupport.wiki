@@ -32,6 +32,8 @@ Visual glitches
 Missing/broken remaps
 * Block: "Pure" shulker box is remapped to Purple shulker box.
 * Item: "Pure" shulker box has probably bad item, keeps "disappearing".
-* Item: Concrete and concrete powder of color gets remapped to white.
+* Item: Concrete powder of a color gets remapped to white. Real concrete powder (as placed by PC player in chest) shows up as Structure Block.
+* Item: Concrete of a color gets remapped to white. Real concrete (as places by PC player in chest) shows up as Observer.
 * Block: No concrete powder can be placed, or shows up if placed by PC, so probably has incorrect mapping.
 * Block: No coral blocks shows up.
+* Item: Corals, as placed in chests by PC player, just disappear. Dead coral, coral fans, or dead coral fans show up as stone.
