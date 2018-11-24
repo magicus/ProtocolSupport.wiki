@@ -28,3 +28,7 @@ Visual glitches
 * Squids are rotated 90 degrees.
 * Breaking block animation is missing for the player breaking the block.
 * Ender dragons are offset vertically, and 45* yaw
+
+Missing/broken remaps
+* Block: "Pure" shulker box is remapped to Purple shulker box.
+* Item: "Pure" shulker box has probably bad item, keeps "disappearing".
