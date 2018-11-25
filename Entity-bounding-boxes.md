@@ -527,4 +527,16 @@ Here are the entity bounding boxes as described in the PE assets. I'm not sure h
 }
 ```
 
-Found issues: Parrot height should be 1 instead of 0.9.
+Found issues: 
+* Parrot height should be 1 instead of 0.9.
+
+* Turtle has dimensions for baby, should be:
+```
+  "TURTLE": {
+    "BoundingBox": {
+      "height": 0.4,
+      "width": 1.2
+    }
+  },
+```
+
