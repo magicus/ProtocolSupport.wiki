@@ -1,0 +1,1 @@
+We get creativeitems.json from https://github.com/pmmp/BedrockData.
