@@ -526,3 +526,5 @@ Here are the entity bounding boxes as described in the PE assets. I'm not sure h
   }
 }
 ```
+
+Found issues: Parrot height should be 1 instead of 0.9.
