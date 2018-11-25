@@ -540,3 +540,4 @@ Found issues:
   },
 ```
 
+* Wither skeleton has height 2, should be 2.01.
