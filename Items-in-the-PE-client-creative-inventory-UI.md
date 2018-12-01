@@ -86,6 +86,7 @@ glass (block)
 [stained glass:]
 white
 light_gray
+gray
 black
 brown
 red
@@ -105,6 +106,7 @@ glass pane
 [stained glass pane:]
 white
 light_gray
+gray
 black
 brown
 red
@@ -181,6 +183,7 @@ red nether brick
 [wool colored:]
 white
 light_gray
+gray
 black
 brown
 red
@@ -199,6 +202,7 @@ pink
 [wool carpet colored:]
 white
 light_gray
+gray
 black
 brown
 red
@@ -217,6 +221,7 @@ pink
 [concrete powder colored:]
 white
 light_gray
+gray
 black
 brown
 red
@@ -235,6 +240,7 @@ pink
 [concrete colored:]
 white
 light_gray
+gray
 black
 brown
 red
@@ -255,6 +261,7 @@ terracotta
 [terracotta colored:]
 white
 light_gray
+gray
 black
 brown
 red
@@ -273,6 +280,7 @@ pink
 [glazed terracotta colored:]
 white
 light_gray
+gray
 black
 brown
 red
@@ -834,12 +842,13 @@ turtle master lvl 2
 slow falling
 slow falling long
 --
-<<<<MISC ITEMS>>>>
+<<<<BEDS, MISC ITEMS>>>>
 [PE screen has non-popped chorus fruit, but missing from creativeitems.json?!]
 stick
 <beds>
 white
 light_gray
+gray
 black
 brown
 red
@@ -876,6 +885,7 @@ shulker box
 [colored]
 white
 light_gray
+gray
 black
 brown
 red
