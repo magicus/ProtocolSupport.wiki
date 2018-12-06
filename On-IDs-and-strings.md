@@ -19,4 +19,6 @@ By removing them, they will not show up in PE creative inventory.
 
 Here's a map that showcase all blocks (updated for 1.12 only): https://www.planetminecraft.com/project/19-resource-pack-test-map/
 
+And another one (first one is a rip-off of this..?): https://www.planetminecraft.com/project/qmagnets-texture-pack-test-map-13w03a/
+
 And here is the "ExMaple" map, used by map visualizers as a demo map: https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/exmaple
