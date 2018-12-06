@@ -16,3 +16,7 @@ peid 99, data 0: Beige mushroom block
 ```
 
 By removing them, they will not show up in PE creative inventory.
+
+Here's a map that showcase all blocks (updated for 1.12 only): https://www.planetminecraft.com/project/19-resource-pack-test-map/
+
+And here is the "ExMaple" map, used by map visualizers as a demo map: https://github.com/overviewer/Minecraft-Overviewer-Addons/tree/master/exmaple
