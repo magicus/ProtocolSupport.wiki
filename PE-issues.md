@@ -15,7 +15,7 @@ Affects gameplay
 Visual glitches
 ---
 * ~~Arrow flying animation seems to be delayed (?) and weird.~~
-* Throwing eggs and snowballs doesn't show the item being thrown until after a delay. (Same as above?)
+* ~~Throwing eggs and snowballs doesn't show the item being thrown until after a delay. (Same as above?)~~
 * Primed TNT entity is missing.
 * No breaking effect when throwing eggs
 * Falling blocks look wrong.
